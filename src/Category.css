@@ -1,0 +1,27 @@
+.categories {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.cat {
+    width: 20%;
+    padding: 25px;
+    color: white;
+    font-size: 24px;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.women {
+    background: #7b4c0f;
+}
+
+.men {
+    background: #03426c;
+}
+
+.kids {
+    background: #014953;
+}

@@ -1,0 +1,38 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, #6a1b9a, #ec407a);
+    padding: 12px 25px;
+    color: white;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.search {
+    width: 40%;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+.nav-right {
+    display: flex;
+    gap: 15px;
+}
+
+.login-btn {
+    background: white;
+    color: #ec407a;
+    border: none;
+    padding: 6px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.cart {
+    font-size: 18px;
+}
